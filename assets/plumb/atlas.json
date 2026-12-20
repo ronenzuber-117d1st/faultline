@@ -1,0 +1,193 @@
+{
+ "cell": 512,
+ "origin": [
+  239,
+  452
+ ],
+ "unitsPerCell": 240,
+ "anims": {
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png"
+   ],
+   "dx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "h": [
+    273,
+    281,
+    283,
+    285,
+    288,
+    283,
+    281,
+    279
+   ]
+  },
+  "combo1": {
+   "frames": [
+    "combo1_0.png",
+    "combo1_1.png",
+    "combo1_2.png",
+    "combo1_3.png"
+   ],
+   "dx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "h": [
+    282,
+    277,
+    279,
+    282
+   ]
+  },
+  "combo2": {
+   "frames": [
+    "combo2_0.png",
+    "combo2_1.png",
+    "combo2_2.png",
+    "combo2_3.png",
+    "combo2_4.png",
+    "combo2_5.png"
+   ],
+   "dx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "h": [
+    282,
+    278,
+    278,
+    268,
+    276,
+    282
+   ]
+  },
+  "walk": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png"
+   ],
+   "dx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "h": [
+    281.5,
+    280.6,
+    284.4,
+    283.4,
+    281.5,
+    280.6,
+    282.5,
+    283.4
+   ],
+   "travel": [
+    30,
+    34,
+    28,
+    24,
+    35,
+    38,
+    27,
+    24
+   ]
+  },
+  "combo4": {
+   "frames": [
+    "combo4_0.png",
+    "combo4_1.png",
+    "combo4_2.png",
+    "combo4_3.png",
+    "combo4_4.png"
+   ],
+   "dx": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "hit": 1
+  },
+  "hurt": {
+   "frames": [
+    "hurt_0.png",
+    "hurt_1.png",
+    "hurt_2.png",
+    "hurt_3.png"
+   ],
+   "dx": [
+    0,
+    44,
+    72,
+    0
+   ]
+  }
+ },
+ "hands": {
+  "combo1": {
+   "1": [
+    395,
+    272
+   ]
+  },
+  "combo2": {
+   "2": [
+    390,
+    262
+   ],
+   "3": [
+    385,
+    265
+   ]
+  },
+  "combo4": {
+   "0": [
+    230,
+    161
+   ],
+   "1": [
+    378,
+    335
+   ],
+   "2": [
+    377,
+    345
+   ]
+  }
+ }
+}

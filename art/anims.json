@@ -1,0 +1,693 @@
+{
+ "plumb": {
+  "key": "#ff00ff",
+  "anims": {
+   "idle": {
+    "note": "breathing fighting stance, a subtle four-beat loop",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "walk": {
+    "note": "one full walking cycle in guard stance: the fists stay up, as in image 1, and only the legs walk. In the top row the nearer leg starts in front, in the bottom row the farther leg starts in front",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "run": {
+    "note": "one full sprint cycle, leaning forward with the arms pumping. The bottom row repeats the top row with the other leg and arm leading",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "jump": {
+    "note": "jump: crouch, rise, peak, landing",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo1": {
+    "note": "combo hit 1 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo2": {
+    "note": "combo hit 2 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo3": {
+    "note": "combo hit 3 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo4": {
+    "note": "combo hit 4 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dash": {
+    "note": "Freight attack (Freight: shoulder charge through a crowd): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "charge": {
+    "note": "Wrecking ball attack (Wrecking ball: the weight circles all round you): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "air": {
+    "note": "Boot stomp attack (Boot stomp): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "airD": {
+    "note": "Anvil attack (Anvil: double gravity landing): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sp": {
+    "note": "Her weight becomes a dragon and whips around her. Level 3 fills the street attack (Her weight becomes a dragon and whips around her. Level 3 fills the street): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spF": {
+    "note": "Haul attack (Haul: hook a line of enemies and reel them in): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spA": {
+    "note": "Hang time attack (Hang time: float everyone below for a juggle): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "grab": {
+    "note": "grab: hold an unseen opponent, strike them, lift, throw. Draw the hero only",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "hurt": {
+    "note": "hurt: flinch, knocked into the air, flat on the ground, getting up",
+    "dx": [
+     0,
+     44,
+     72,
+     0
+    ]
+   }
+  }
+ },
+ "oboe": {
+  "key": "#00ff00",
+  "anims": {
+   "idle": {
+    "note": "breathing fighting stance, a subtle four-beat loop",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "walk": {
+    "note": "one full walking cycle in guard stance: the fists stay up, as in image 1, and only the legs walk. In the top row the nearer leg starts in front, in the bottom row the farther leg starts in front",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "run": {
+    "note": "one full sprint cycle, leaning forward with the arms pumping. The bottom row repeats the top row with the other leg and arm leading",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "jump": {
+    "note": "jump: crouch, rise, peak, landing",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo1": {
+    "note": "combo hit 1 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo2": {
+    "note": "combo hit 2 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo3": {
+    "note": "combo hit 3 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo4": {
+    "note": "combo hit 4 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo5": {
+    "note": "combo hit 5 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo6": {
+    "note": "combo hit 6 of 6: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dash": {
+    "note": "Slide kick under guards attack (Slide kick under guards): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "charge": {
+    "note": "Crescendo attack (Crescendo: three kicks and a burst of fire): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "air": {
+    "note": "Spinning heel, hits twice attack (Spinning heel, hits twice): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "airD": {
+    "note": "Drumroll attack (Drumroll: bounce from head to head): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sp": {
+    "note": "Fire rises from the ground in one, two or three rings attack (Fire rises from the ground in one, two or three rings): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spF": {
+    "note": "Fire line attack (Fire line: flames race down the lane): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spA": {
+    "note": "Updraft attack (Updraft: fire below and a second jump): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "grab": {
+    "note": "grab: hold an unseen opponent, strike them, lift, throw. Draw the hero only",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "hurt": {
+    "note": "hurt: flinch, knocked into the air, flat on the ground, getting up",
+    "dx": [
+     0,
+     44,
+     72,
+     0
+    ]
+   }
+  }
+ },
+ "tack": {
+  "key": "#ff00ff",
+  "anims": {
+   "idle": {
+    "note": "breathing fighting stance, a subtle four-beat loop",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "walk": {
+    "note": "one full walking cycle in guard stance: the fists stay up, as in image 1, and only the legs walk. In the top row the nearer leg starts in front, in the bottom row the farther leg starts in front",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "run": {
+    "note": "one full sprint cycle, leaning forward with the arms pumping. The bottom row repeats the top row with the other leg and arm leading",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "jump": {
+    "note": "jump: crouch, rise, peak, landing",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo1": {
+    "note": "combo hit 1 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo2": {
+    "note": "combo hit 2 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo3": {
+    "note": "combo hit 3 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo4": {
+    "note": "combo hit 4 of 4: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dash": {
+    "note": "Doorway attack (Doorway: a clothesline that clears the lane): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "charge": {
+    "note": "Haymaker attack (Haymaker: one huge swing): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "air": {
+    "note": "Elbow attack (Elbow): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "airD": {
+    "note": "Belly flop attack (Belly flop): wind-up, contact, follow-through, recovery",
+    "dx": [
+     -30,
+     -52,
+     -52,
+     -52
+    ]
+   },
+   "sp": {
+    "note": "Explosions. One, then three, then the whole street attack (Explosions. One, then three, then the whole street): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spF": {
+    "note": "Powder punch attack (Powder punch: a lunge that explodes): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spA": {
+    "note": "Bomb drop attack (Bomb drop: explodes on landing): wind-up, contact, follow-through, recovery",
+    "dx": [
+     -30,
+     -52,
+     -52,
+     -52
+    ]
+   },
+   "grab": {
+    "note": "grab: hold an unseen opponent, strike them, lift, throw. Draw the hero only",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "hurt": {
+    "note": "hurt: flinch, knocked into the air, flat on the ground, getting up",
+    "dx": [
+     0,
+     44,
+     72,
+     0
+    ]
+   }
+  }
+ },
+ "relay": {
+  "key": "#0000ff",
+  "anims": {
+   "idle": {
+    "note": "breathing fighting stance, a subtle four-beat loop",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "walk": {
+    "note": "one full walking cycle in guard stance: the fists stay up, as in image 1, and only the legs walk. In the top row the nearer leg starts in front, in the bottom row the farther leg starts in front",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "run": {
+    "note": "one full sprint cycle, leaning forward with the arms pumping. The bottom row repeats the top row with the other leg and arm leading",
+    "dx": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "jump": {
+    "note": "jump: crouch, rise, peak, landing",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo1": {
+    "note": "combo hit 1 of 5: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo2": {
+    "note": "combo hit 2 of 5: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo3": {
+    "note": "combo hit 3 of 5: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo4": {
+    "note": "combo hit 4 of 5: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "combo5": {
+    "note": "combo hit 5 of 5: wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "dash": {
+    "note": "Express attack (Express: skate straight through them): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "charge": {
+    "note": "Rush order attack (Rush order: a five-hit flurry): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "air": {
+    "note": "Baton sweep attack (Baton sweep): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "airD": {
+    "note": "Drop-off attack (Drop-off: plunge and bounce): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sp": {
+    "note": "Runs out and back twice, hitting everyone. Higher levels reach further attack (Runs out and back twice, hitting everyone. Higher levels reach further): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spF": {
+    "note": "Shortcut attack (Shortcut: blink ahead, echo strikes behind): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "spA": {
+    "note": "Split attack (Split: your echo slams down, you stay up): wind-up, contact, follow-through, recovery",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "grab": {
+    "note": "grab: hold an unseen opponent, strike them, lift, throw. Draw the hero only",
+    "dx": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "hurt": {
+    "note": "hurt: flinch, knocked into the air, flat on the ground, getting up",
+    "dx": [
+     0,
+     44,
+     72,
+     0
+    ]
+   }
+  }
+ }
+}

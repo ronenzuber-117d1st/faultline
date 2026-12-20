@@ -1,0 +1,10 @@
+﻿# byte-compiled
+__pycache__/
+*.pyc
+
+# painted originals (large PNGs managed separately)
+art/painted/
+
+# OS
+.DS_Store
+Thumbs.db
